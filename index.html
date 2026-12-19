@@ -152,17 +152,15 @@
         <p class="byline">with Jan Rovirosa &nbsp;·&nbsp; advised by Prof. Alejandra Quintos</p>
         <p class="note">Preprint, arXiv:2605.04690. Presented at the UW–Madison Undergraduate Research Symposium (April 2026) and the ASA Midwest Regional Conference on Data Science and Statistics (May 2026).</p>
         <p class="abstract">
-          Stock returns don't really satisfy the Markov property: where a stock goes tomorrow
-          depends on more than where it sits today. The standard fix is to estimate transition
-          probabilities by counting historical moves, but that falls apart fast, since 99.9% of
-          the transitions in our data show up fewer than five times. So we used a neural network
-          to generate the transition matrix instead, letting it shift with market conditions while
-          forcing the output to stay a plain probability matrix you can read off and inspect.
-          The result we didn't expect was about volatility. Conditioning on realized volatility
-          rather than past returns gave better out-of-sample fit in 9 of 10 bank stocks over
-          24 years, and high-volatility stretches consistently narrowed the range of next-day
-          outcomes instead of widening it, which is backwards from how turbulent markets are
-          usually described. That pattern held in all 54 configurations we ran.
+          Equity returns don't satisfy the Markov property, and estimating transition
+          probabilities by counting historical moves doesn't work either: 99.9% of the
+          transitions in our data occur fewer than five times. We use a neural network to
+          generate the transition matrix instead, so it can vary with market conditions while
+          the output stays an ordinary probability matrix that can be inspected directly.
+          Conditioning on realized volatility rather than past returns improves out-of-sample
+          fit in 9 of 10 bank stocks over 24 years. High-volatility periods narrow the range of
+          next-day outcomes rather than widening it, and the effect holds across all 54
+          configurations we ran.
         </p>
         <p class="entry-links">
           <a class="read" href="https://arxiv.org/abs/2605.04690" data-goatcounter-click="markov-arxiv" target="_blank" rel="noopener">arXiv:2605.04690</a>
@@ -175,16 +173,15 @@
         <h3>Who Captures Trade-Network Growth? Institutional Capacity and the Absorption of Foreign Shocks</h3>
         <p class="note">Final draft complete. Publication to follow.</p>
         <p class="abstract">
-          When your trading partners' economies grow, how much of that growth actually comes
-          back to you? Our guess was that it depends less on the trade itself than on whether
-          the receiving country's institutions can capture the gains. We tested that with Double
-          Machine Learning on 111 countries from 1996 to 2023, using commodity price swings to
-          isolate partner growth that has nothing to do with the receiving country. The gap turned
-          out to be enormous. Countries in the bottom third on political stability absorb
-          essentially none of their partners' growth, while countries in the top third absorb 86%
-          of it, and a one standard deviation gain in stability moves the absorption rate by 0.30.
-          We pushed it through six governance measures, four estimation methods, and a placebo
-          test on timing, and the gradient held every time. If anything, the baseline understates it.
+          We estimate how much of its trading partners' GDP growth a country absorbs, and
+          whether that depends on the quality of its institutions. The estimates come from
+          Double Machine Learning on 111 countries from 1996 to 2023, using commodity price
+          shocks to isolate partner growth unrelated to the receiving country. Countries in the
+          bottom third on political stability absorb close to none of their partners' growth;
+          countries in the top third absorb 86% of it. A one standard deviation increase in
+          stability raises the absorption rate by 0.30. The gradient holds across six governance
+          measures, four estimation methods, and a placebo test on timing, and the baseline
+          estimates are likely a lower bound.
         </p>
         <a class="read" href="Jesse_Schmolze_ECON580_Final_Draft.pdf" data-goatcounter-click="econ580-paper" target="_blank" rel="noopener">Read the paper (PDF)</a>
       </article>
